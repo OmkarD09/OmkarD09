@@ -12,9 +12,13 @@
 <h2>💫 About Me</h2>
 
 - 💻 **Full-Stack & Applied AI Engineer** building production-oriented apps with React, Next.js, TypeScript, Node.js, and Python (FastAPI)
+
 - 🤖 **Building with AI** — LLM APIs, RAG pipelines, OCR, speech/intake workflows, and policy-guarded AI orchestration
+
 - 🌍 **Open Source Contributor** — shipping fixes, tests, and PR reviews (recently contributing to `accordproject/apap`)
+
 - ⚙️ **Builder Mindset** — turning messy real-world problems into reliable, deployed software
+
 - 📫 **Reach Out:** [omkardhakane101@gmail.com](mailto:omkardhakane101@gmail.com)
 
 <br clear="right" />
