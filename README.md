@@ -11,6 +11,7 @@
 
 <h2>💫 About Me</h2>
 
+
 - 💻 **Full-Stack & Applied AI Engineer** building production-oriented apps with React, Next.js, TypeScript, Node.js, and Python (FastAPI)
 
 - 🤖 **Building with AI** — LLM APIs, RAG pipelines, OCR, speech/intake workflows, and policy-guarded AI orchestration
