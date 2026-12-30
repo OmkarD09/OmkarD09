@@ -23,20 +23,24 @@
 
 ## 🚀 Featured Projects
 
-### ⚖️ Docket — PayPal Dispute Evidence & Decision Engine
-An AI-assisted evidence reconciliation and decision engine for PayPal disputes, built with structured extraction, policy guardrails, and tamper-evident audit workflows *(PayPal AI Hackathon 2026)*.
-- **Stack:** Python · FastAPI · React · SQLite · Gemini API · PayPal Disputes/Orders APIs
-- **Links:** [Source Code](https://github.com/OmkarD09/Docket)
-
 ### 🩺 SwasthyaVaani — AI Clinical Intake Assistant
 A multilingual AI-assisted clinical case-taking platform that collects structured patient information through a guided, safety-oriented conversational workflow.
 - **Focus:** Guided clinical intake · Structured medical data · Safety-oriented AI workflows
 - **Links:** [Live Demo](https://swasthya-vaani-azure.vercel.app/) · [Source Code](https://github.com/OmkarD09/SwasthyaVaani)
 
+
 ### 🔍 JanTrack Mumbai
 A civic transparency platform and digital report card empowering Mumbai citizens with verified candidate data across local wards.
 - **Key Features:** Verified candidate profiles, promise & performance tracking, side-by-side comparisons, AI civic assistant (*Jan Sahayak*), geolocated issue reporting, and ward-level fund utilization dashboards
 - **Links:** [Live Demo](https://jantrack-mumbai.vercel.app) · [Source Code](https://github.com/OmkarD09/JanTrack-Mumbai)
+
+
+### ⚖️ Docket — PayPal Dispute Evidence & Decision Engine
+An AI-assisted evidence reconciliation and decision engine for PayPal disputes, built with structured extraction, policy guardrails, and tamper-evident audit workflows *(PayPal AI Hackathon 2026)*.
+- **Stack:** Python · FastAPI · React · SQLite · Gemini API · PayPal Disputes/Orders APIs
+- **Links:** [Source Code](https://github.com/OmkarD09/Docket)
+
+
 
 ---
 
